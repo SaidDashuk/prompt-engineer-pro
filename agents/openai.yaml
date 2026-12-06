@@ -1,0 +1,4 @@
+interface:
+  display_name: "Промпт Инженер Pro для Codex"
+  short_description: "Составление и доработка промптов по идее или черновику"
+  default_prompt: "$prompt-engineer-pro Составь шаблон промпта для разбора интервью с клиентом по расшифровке."
